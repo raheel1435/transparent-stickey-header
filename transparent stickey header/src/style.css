@@ -1,0 +1,72 @@
+/*========== UNIVERSAL RESET code for COPY/PAST=================  */
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/*========== END OF UNIVERSAL RESET code for COPY/PAST=================  */
+
+/*========== HEADER code for COPY/PAST=================  */
+html, body {
+  font-family: 'Roboto', sans-serif;
+  overflow-x: hidden;
+  background: #f5f5f5;
+  color: #111;
+}
+
+/* Header */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 40px;
+  z-index: 1000;
+  background-color: rgba(0, 71, 206, 0.35);
+  backdrop-filter: blur(8px);
+  color: white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.header-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+}
+/*========== END OF HEADER code for COPY/PAST=================  */
+
+
+
+/*========== USER CAN CHANGE THIS SECTION FOR THEIR OWN USE=================  */
+/* Hero Section */
+.hero-section {
+  padding-top: 100px; /* keep image below header */
+  padding-bottom: 80px; /* extra space before footer for scroll */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 120vh; /* ensures one smooth scroll */
+  background: linear-gradient(to bottom, #ffffff, #f0f0f0);
+}
+
+.hero-image {
+  width: 70%;
+  max-width: 1000px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  object-fit: cover;
+}
+
+/*========== END OF THE SECTION THAT USER CAN CHANGE FOR THEIR OWN USE=================  */
+
+
+/*========== Footer code for COPY/PAST=================  */
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #222;
+  color: #fff;
+}
+/*========== END OF Footer code for COPY/PAST=================  */
